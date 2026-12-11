@@ -1,0 +1,20 @@
+{
+ "decision": 4171,
+ "rule": "Names that live traffic, stored data or deployed bindings depend on keep their spelling. They are DERIVED aliases of the term shown, never renamed. A rename needs its own migration.",
+ "aliases": [
+  {
+   "name": "WRAP_SEGMENTS",
+   "kind": "env var",
+   "lexicon_term": "AUD-AUDIENCE",
+   "status": "DERIVED",
+   "note": "Live name; never renamed. First seen in pretrain_fcmae.sh."
+  },
+  {
+   "name": "METRIC_WORKERS",
+   "kind": "env var",
+   "lexicon_term": "SYS-CF-WORKER",
+   "status": "DERIVED",
+   "note": "Live name; never renamed. First seen in scripts/benchmark/submit_slurm.sh."
+  }
+ ]
+}
