@@ -1,0 +1,14 @@
+# GitLab is the CI runner only; GitHub stays the source (pull mirror). AChA Phraseology (decision 4171): no file may gain banned words.
+# Ratchet baseline in .lexicon/baseline.json; the gate lives inside the job.
+workflow:
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_COMMIT_BRANCH =~ /^claude\//
+
+lexicon-lint:
+  image: node:22-bookworm
+  tags: [saas-linux-small-amd64]
+  interruptible: true
+  timeout: 5m
+  script:
+    - node .lexicon/lint.mjs
