@@ -1,1 +1,13 @@
-{ "ext":["md","mdx","txt"], "exclude": [], "note": "AChA Phraseology (decision 4171). Ratchet: no file may gain findings. Lower the bar with: node .lexicon/lint.mjs --update" }
+{
+ "ext": [
+  "md",
+  "mdx",
+  "txt"
+ ],
+ "exclude": [
+  "^README\\.md$",
+  "^(binaries|config|docs|scripts)/"
+ ],
+ "note": "AChA Phraseology (decision 4171). Ratchet: no file may gain findings. Lower the bar with: node .lexicon/lint.mjs --update",
+ "exclude_note": "Upstream Transcoda (butterkeks) README, binaries, config, docs and scripts: third-party wording, not ours to word (brief rule 3). AChA files (.gitlab-ci.yml, .lexicon/) stay linted."
+}

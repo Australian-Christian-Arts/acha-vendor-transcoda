@@ -1,16 +1,5 @@
 {
  "decision": 4171,
- "total": 111,
- "files": {
-  "README.md": 5,
-  "binaries/rhythm_checker/README.md": 2,
-  "binaries/spine_checker/README.md": 7,
-  "config/README.md": 2,
-  "docs/TRAINING_AND_DATA.md": 5,
-  "docs/guides/profiling_dataset_generation.md": 30,
-  "scripts/benchmark/README.md": 1,
-  "scripts/dataset_generation/augmentation/README.md": 1,
-  "scripts/dataset_generation/dataset_generation/DESIGN.md": 57,
-  "scripts/dataset_generation/normalization/README.md": 1
- }
+ "total": 0,
+ "files": {}
 }
